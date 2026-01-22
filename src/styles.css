@@ -8,7 +8,6 @@
 }
 
 :root {
-
   --color-primary: #ffffff;
   --color-h2-hero: #cf9919;
   --color-secondary: #2563eb;
@@ -22,7 +21,7 @@
   --font-sans: "Inter", sans-serif;
   --border-services: #6b1c3d;
   --background-list-services: #faf9f7;
-  --color-services-p: #6c727e ;
+  --color-services-p: #6c727e;
   /* Paleta Editora Cabala - elegante e editorial */
   --color-gold: #c5a572;
   --color-wine: #6b1c3d;
@@ -115,7 +114,7 @@
   justify-content: center;
   padding: 0 1.5rem;
   text-align: center;
-  background: url("/src/imagens/Book.png") center / cover no-repeat;
+  background: url("../src/imagens/Book.png") center / cover no-repeat;
 }
 
 .hero::before {
@@ -322,7 +321,6 @@
   position: relative;
 }
 
-
 /* Grid mobile first */
 .services-grid {
   list-style: none;
@@ -339,7 +337,9 @@
   padding: 2.5rem 2rem;
   background-color: var(--background-list-services);
   text-align: left;
-  transition: box-shadow 0.3s ease, transform 0.3s ease-in-out;
+  transition:
+    box-shadow 0.3s ease,
+    transform 0.3s ease-in-out;
 }
 
 .services-list-card:hover {
@@ -394,13 +394,7 @@
       rgba(255, 255, 255, 0.04),
       transparent 55%
     ),
-    linear-gradient(
-      135deg,
-      #7a1f3d 0%,
-      #4b2354 40%,
-      #1c2c4c 75%,
-      #0f1e3a 100%
-    );
+    linear-gradient(135deg, #7a1f3d 0%, #4b2354 40%, #1c2c4c 75%, #0f1e3a 100%);
   color: #fff;
 }
 
@@ -677,12 +671,9 @@
   color: #aaa;
 }
 
-
-
 /* DESKTOP MODE */
 
 @media (min-width: 1024px) {
-
   /* HERO */
   .hero-content {
     max-width: 620px;
@@ -717,7 +708,9 @@
   /* PROCESSO (Como funciona) */
   .process-list {
     display: flex;
-    text-align: center; justify-content: center; align-items: center;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
     gap: 3rem;
     margin: 0 auto;
   }
@@ -730,6 +723,10 @@
   .services-grid {
     grid-template-columns: repeat(3, 1fr);
     width: 80%;
+  }
+
+  .services-list-card i {
+    margin: 0 auto;
   }
 
   .services-list-card {
@@ -792,6 +789,4 @@
   .footer-social {
     text-align: left;
   }
-
-  
 }
